@@ -1,0 +1,17 @@
+{
+  "name": "9Н • Дневник",
+  "short_name": "9Н Дневник",
+  "start_url": "/diary-9n/",
+  "scope": "/diary-9n/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
